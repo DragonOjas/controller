@@ -1,0 +1,1 @@
+Hello, I am Ojas Kumar from Team Code Dragon. I am competing in the Generative AI track. My project is CureAi, a multimodal clinical co-pilot I designed to solve a critical problem: everyone—no matter their age or background—struggling with complex medical jargon, language barriers, and dangerous drug interactions. CureAi makes healthcare accessible for everyone, everywhere
